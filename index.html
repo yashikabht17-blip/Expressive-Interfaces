@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Too Many Tabs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Too Many Tabs</h1>
+        <button onclick="restartProject()">Start over</button>
+    </div>
+
+    <div id="experience">
+        <div class="scene" id="intro">
+            <p class="small-text">A SMALL EXPERIMENT IN ATTENTION</p>
+            <h2>One more tab.</h2>
+            <p>An assignment. A message. Something you forgot.</p>
+            <p>How much can one screen hold?</p>
+
+            <div class="intro-tab">
+                <p>Currently open: 1 tab</p>
+                <h3>It always starts with one.</h3>
+                <button onclick="startProject()">Open another tab</button>
+            </div>
+        </div>
+
+        <div class="scene" id="overload">
+            <h2>Everything wants your attention.</h2>
+            <p>Close each tab to make some space.</p>
+            <p id="tab-count">6 tabs open</p>
+
+            <div class="meter">
+                <div id="meter-fill"></div>
+            </div>
+
+            <div class="tabs">
+                <div class="tab" id="tab0">
+                    <p class="tab-title">ASSIGNMENT</p>
+                    <h3>Just finish this first.</h3>
+                    <p>Then you can take a break.</p>
+                    <button onclick="closeTab(0)">Close</button>
+                </div>
+
+                <div class="tab" id="tab1">
+                    <p class="tab-title">GROUP CHAT</p>
+                    <h3>Are you there?</h3>
+                    <p>Another message needs a reply.</p>
+                    <button onclick="closeTab(1)">Close</button>
+                </div>
+
+                <div class="tab" id="tab2">
+                    <p class="tab-title">SOCIAL MEDIA</p>
+                    <h3>One more scroll.</h3>
+                    <p>There is always something new.</p>
+                    <button onclick="closeTab(2)">Close</button>
+                </div>
+
+                <div class="tab" id="tab3">
+                    <p class="tab-title">TOMORROW</p>
+                    <h3>What comes next?</h3>
+                    <p>You are already thinking ahead.</p>
+                    <button onclick="closeTab(3)">Close</button>
+                </div>
+
+                <div class="tab" id="tab4">
+                    <p class="tab-title">EMAIL</p>
+                    <h3>One quick check.</h3>
+                    <p>Maybe this one is important.</p>
+                    <button onclick="closeTab(4)">Close</button>
+                </div>
+
+                <div class="tab" id="tab5">
+                    <p class="tab-title">EVERYTHING ELSE</p>
+                    <h3>Did you forget something?</h3>
+                    <p>You cannot quite remember what.</p>
+                    <button onclick="closeTab(5)">Close</button>
+                </div>
+            </div>
+
+            <p id="notification">A new message. Another thing to do.</p>
+        </div>
+
+        <div class="scene" id="pause">
+            <h2>A little less.</h2>
+            <p>Click the circle, then keep the mouse still for four seconds.</p>
+            <p>On a phone, tap the circle and wait.</p>
+
+            <div class="circle-space">
+                <button id="pause-circle" onclick="startPause()">Pause</button>
+            </div>
+
+            <p id="pause-count">Click the circle to begin.</p>
+            <button onclick="changeScene(3)">Continue without waiting</button>
+        </div>
+
+        <div class="scene" id="choices">
+            <h2>What deserves your next moment?</h2>
+            <p>Keep one thing open. Everything else can wait.</p>
+
+            <div class="choice-buttons">
+                <button onclick="chooseFocus(0)">One task</button>
+                <button onclick="chooseFocus(1)">A break</button>
+                <button onclick="chooseFocus(2)">Someone</button>
+                <button onclick="chooseFocus(3)">A small idea</button>
+            </div>
+        </div>
+
+        <div class="scene" id="ending">
+            <h2>One thing is enough.</h2>
+            <p>You closed six distractions.</p>
+
+            <div id="final-tab">
+                <p class="small-text">YOU CHOSE</p>
+                <h3 id="chosen-focus">One task</h3>
+                <p id="final-message">One small step is a place to start.</p>
+            </div>
+
+            <button onclick="restartProject()">Try again</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p id="stage-text">Stage 1 of 5</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

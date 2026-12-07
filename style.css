@@ -1,0 +1,170 @@
+body {
+    margin: 0;
+    background-color: #f4f1e9;
+    color: #292a25;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    border-bottom: 1px solid #ccc7bc;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 42px;
+    font-weight: normal;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+button {
+    background-color: #bd503b;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    padding: 12px 18px;
+    margin: 8px;
+    border: 1px solid #292a25;
+    cursor: pointer;
+}
+
+.scene {
+    display: none;
+    text-align: center;
+    padding: 45px 6%;
+    min-height: 430px;
+}
+
+#intro {
+    display: block;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.intro-tab,
+#final-tab {
+    background-color: #e8e2ce;
+    border: 1px solid #292a25;
+    max-width: 420px;
+    padding: 25px;
+    margin: 30px auto;
+}
+
+#overload {
+    background-color: #efddd2;
+}
+
+.meter {
+    background-color: #d2c3b8;
+    height: 8px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#meter-fill {
+    width: 100%;
+    height: 8px;
+    background-color: #bd503b;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+.tab {
+    background-color: #f9f4e8;
+    border: 1px solid #292a25;
+    width: 230px;
+    max-width: 100%;
+    padding: 15px;
+    margin: 10px;
+    text-align: left;
+}
+
+.tab-title {
+    border-bottom: 1px solid #777568;
+    padding-bottom: 10px;
+    font-size: 12px;
+}
+
+#tab1,
+#tab3 {
+    background-color: #dce2ce;
+}
+
+#tab2,
+#tab5 {
+    background-color: #e3dbea;
+}
+
+#notification {
+    font-size: 14px;
+}
+
+#pause {
+    background-color: #e4e9dc;
+}
+
+.circle-space {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 200px;
+}
+
+#pause-circle {
+    background-color: #cbd6bf;
+    color: #292a25;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    padding: 0;
+    font-size: 23px;
+}
+
+.choice-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 35px auto;
+}
+
+.choice-buttons button {
+    background-color: #e8e2ce;
+    color: #292a25;
+    width: 190px;
+    min-height: 90px;
+    font-size: 21px;
+}
+
+#chosen-focus {
+    font-size: 32px;
+}
+
+.footer {
+    padding: 15px;
+    text-align: center;
+    font-size: 13px;
+    border-top: 1px solid #ccc7bc;
+}
